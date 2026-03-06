@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { ArrowLeft, Briefcase, Shield, User, Building2 } from "lucide-react";
+import adminImage from "@/assets/admin.jpeg";
+import internImage from "@/assets/intern.jpeg";
 
 type Step = "role" | "form";
 type Role = "intern" | "admin";
@@ -34,7 +36,7 @@ const Login = () => {
           </button>
 
           <div className="text-lg font-bold tracking-tight text-gray-800">
-            We<span className="text-orange-500">Intern</span>
+            We<span className="text-yellow-500">Intern</span>
           </div>
 
           <div className="w-10" />
@@ -44,7 +46,7 @@ const Login = () => {
       {/* Role Selection */}
       {step === "role" && (
         <div className="flex-1 px-4 pb-10 pt-6">
-          <div className="mx-auto w-full max-w-md md:max-w-3xl">
+          <div className="mx-auto w-full max-w-md md:max-w-5xl">
             <div className="text-center mb-6">
               <h2 className="text-2xl md:text-3xl font-semibold text-gray-900">How would you like to proceed ?</h2>
             </div>
@@ -54,14 +56,10 @@ const Login = () => {
                 onClick={() => handleRoleSelect("intern")}
                 className="w-full rounded-2xl border border-gray-200 bg-white shadow-sm hover:shadow-md transition overflow-hidden"
               >
-                <div className="p-6 text-left">
-                  <div className="text-xl md:text-2xl font-semibold text-gray-900">Continue as Intern</div>
-                  <div className="text-sm md:text-base text-gray-600 mt-1">Explore and apply for internships</div>
-                </div>
                 <div className="w-full bg-white px-3 pb-6">
-                  <div className="w-full aspect-[3/2] rounded-2xl overflow-hidden bg-white flex items-center justify-center">
+                  <div className="w-full aspect-[4/3] rounded-2xl overflow-hidden bg-white flex items-center justify-center">
                     <img
-                      src="https://img.freepik.com/premium-vector/male-student-wearing-black-backpack-holding-copybooks-files_917213-249410.jpg"
+                      src={internImage}
                       alt="Intern illustration"
                       className="h-full w-full object-contain"
                       loading="lazy"
@@ -75,14 +73,10 @@ const Login = () => {
                 onClick={() => handleRoleSelect("admin")}
                 className="w-full rounded-2xl border border-gray-200 bg-white shadow-sm hover:shadow-md transition overflow-hidden"
               >
-                <div className="p-6 text-left">
-                  <div className="text-xl md:text-2xl font-semibold text-gray-900">Continue as Admin</div>
-                  <div className="text-sm md:text-base text-gray-600 mt-1">Manage and create internships</div>
-                </div>
                 <div className="w-full bg-white px-3 pb-6">
-                  <div className="w-full aspect-[3/2] rounded-2xl overflow-hidden bg-white flex items-center justify-center">
+                  <div className="w-full aspect-[4/3] rounded-2xl overflow-hidden bg-white flex items-center justify-center">
                     <img
-                      src="https://img.freepik.com/premium-vector/employee-office-vector-design_833755-19038.jpg"
+                      src={adminImage}
                       alt="Admin illustration"
                       className="h-full w-full object-contain"
                       loading="lazy"
@@ -131,7 +125,7 @@ const Login = () => {
                     type="email"
                     required
                     placeholder="you@example.com"
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-4 focus:ring-orange-500/15"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-4 focus:ring-yellow-500/15"
                   />
                 </div>
                 <div>
@@ -140,13 +134,13 @@ const Login = () => {
                     type="password"
                     required
                     placeholder="••••••••"
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-4 focus:ring-orange-500/15"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-4 focus:ring-yellow-500/15"
                   />
                 </div>
 
                 <button
                   type="submit"
-                  className="w-full mt-2 px-4 py-3 rounded-xl bg-orange-500 text-white font-semibold hover:bg-orange-600 transition"
+                  className="w-full mt-2 px-4 py-3 rounded-xl bg-yellow-500 text-white font-semibold hover:bg-yellow-600 transition"
                 >
                   Login
                 </button>
@@ -157,7 +151,7 @@ const Login = () => {
               Don't have an account?{" "}
               <button
                 onClick={() => navigate("/register")}
-                className="text-orange-600 font-semibold hover:underline"
+                className="text-yellow-600 font-semibold hover:underline"
                 type="button"
               >
                 Register

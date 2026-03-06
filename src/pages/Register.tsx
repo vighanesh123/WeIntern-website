@@ -127,7 +127,7 @@ const Register = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-orange-50 via-white to-blue-50 px-4 py-10">
+    <div className="min-h-screen bg-gradient-to-br from-yellow-50 via-white to-blue-50 px-4 py-10">
       <div className="mx-auto w-full max-w-3xl">
         <div className="flex items-center justify-between mb-8">
           <button
@@ -155,7 +155,7 @@ const Register = () => {
             </p>
             <div className="mt-4 h-2 w-full rounded-full bg-gray-100 overflow-hidden">
               <div
-                className="h-full bg-gradient-to-r from-orange-500 to-orange-400"
+                className="h-full bg-gradient-to-r from-yellow-500 to-yellow-400"
                 style={{ width: `${((step + 1) / stepTitles.length) * 100}%` }}
               />
             </div>
@@ -171,7 +171,7 @@ const Register = () => {
                     onChange={(e) => setField("fullName", e.target.value)}
                     type="text"
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
                 <div>
@@ -181,7 +181,7 @@ const Register = () => {
                     onChange={(e) => setField("email", e.target.value)}
                     type="email"
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
                 <div>
@@ -191,7 +191,7 @@ const Register = () => {
                     onChange={(e) => setField("mobile", e.target.value)}
                     type="tel"
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
                 <div>
@@ -202,7 +202,7 @@ const Register = () => {
                     type="number"
                     min={1}
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
                 <div>
@@ -210,7 +210,7 @@ const Register = () => {
                   <select
                     value={form.gender}
                     onChange={(e) => setField("gender", e.target.value)}
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   >
                     <option value="">Select</option>
                     <option value="male">Male</option>
@@ -226,7 +226,7 @@ const Register = () => {
                     onChange={(e) => setField("dob", e.target.value)}
                     type="date"
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
                 <div>
@@ -236,7 +236,7 @@ const Register = () => {
                     onChange={(e) => setField("city", e.target.value)}
                     type="text"
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
                 <div>
@@ -246,7 +246,7 @@ const Register = () => {
                     onChange={(e) => setField("state", e.target.value)}
                     type="text"
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
                 <div>
@@ -256,7 +256,7 @@ const Register = () => {
                     onChange={(e) => setField("country", e.target.value)}
                     type="text"
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
                 <div className="md:col-span-2">
@@ -266,7 +266,7 @@ const Register = () => {
                     onChange={(e) => setField("nationality", e.target.value)}
                     type="text"
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
               </div>
@@ -281,7 +281,7 @@ const Register = () => {
                     onChange={(e) => setField("college", e.target.value)}
                     type="text"
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
                 <div>
@@ -292,7 +292,7 @@ const Register = () => {
                     type="text"
                     placeholder="B.Tech / BCA / MCA / Diploma"
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
                 <div>
@@ -303,7 +303,7 @@ const Register = () => {
                     type="text"
                     placeholder="CSE / IT / ECE / AI"
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
                 <div>
@@ -313,7 +313,7 @@ const Register = () => {
                     onChange={(e) => setField("yearOrSem", e.target.value)}
                     type="text"
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
                 <div>
@@ -324,7 +324,7 @@ const Register = () => {
                     type="number"
                     min={2000}
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
                 <div className="md:col-span-2">
@@ -334,7 +334,7 @@ const Register = () => {
                     onChange={(e) => setField("cgpa", e.target.value)}
                     type="text"
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
               </div>
@@ -350,7 +350,7 @@ const Register = () => {
                     type="text"
                     placeholder="HTML, CSS, JavaScript, React, Python..."
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
                 <div className="md:col-span-2">
@@ -359,7 +359,7 @@ const Register = () => {
                     value={form.secondarySkills}
                     onChange={(e) => setField("secondarySkills", e.target.value)}
                     type="text"
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
                 <div className="md:col-span-2">
@@ -370,7 +370,7 @@ const Register = () => {
                     type="text"
                     placeholder="Git, GitHub, VS Code, Figma..."
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
                 <div className="md:col-span-2">
@@ -380,7 +380,7 @@ const Register = () => {
                     onChange={(e) => setField("projectsCompleted", e.target.value)}
                     rows={4}
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
               </div>
@@ -394,7 +394,7 @@ const Register = () => {
                     value={form.internshipDomain}
                     onChange={(e) => setField("internshipDomain", e.target.value)}
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   >
                     <option value="">Select domain</option>
                     <option value="web">Web Development</option>
@@ -411,7 +411,7 @@ const Register = () => {
                     value={form.internshipType}
                     onChange={(e) => setField("internshipType", e.target.value)}
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   >
                     <option value="">Select type</option>
                     <option value="wfh">Work From Home</option>
@@ -425,7 +425,7 @@ const Register = () => {
                     value={form.internshipDuration}
                     onChange={(e) => setField("internshipDuration", e.target.value)}
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   >
                     <option value="">Select duration</option>
                     <option value="1">1 Month</option>
@@ -440,7 +440,7 @@ const Register = () => {
                     onChange={(e) => setField("availabilityStartDate", e.target.value)}
                     type="date"
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
               </div>
@@ -473,7 +473,7 @@ const Register = () => {
                     onChange={(e) => setField("portfolio", e.target.value)}
                     type="url"
                     placeholder="https://"
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
                 <div>
@@ -484,7 +484,7 @@ const Register = () => {
                     type="url"
                     placeholder="https://github.com/username"
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
                 <div>
@@ -495,7 +495,7 @@ const Register = () => {
                     type="url"
                     placeholder="https://linkedin.com/in/username"
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
               </div>
@@ -510,7 +510,7 @@ const Register = () => {
                     onChange={(e) => setField("whyInternship", e.target.value)}
                     rows={5}
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
                 <div>
@@ -518,7 +518,7 @@ const Register = () => {
                   <select
                     value={form.priorExperience}
                     onChange={(e) => setField("priorExperience", e.target.value)}
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   >
                     <option value="no">No</option>
                     <option value="yes">Yes</option>
@@ -532,7 +532,7 @@ const Register = () => {
                       onChange={(e) => setField("priorExperienceDetails", e.target.value)}
                       rows={4}
                       required
-                      className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                      className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                     />
                   </div>
                 )}
@@ -543,7 +543,7 @@ const Register = () => {
                     onChange={(e) => setField("hearAboutUs", e.target.value)}
                     type="text"
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-orange-500/20"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-4 focus:ring-yellow-500/20"
                   />
                 </div>
               </div>
@@ -588,7 +588,7 @@ const Register = () => {
                   type="button"
                   onClick={handleNext}
                   disabled={!isStepValid()}
-                  className="px-6 py-3 rounded-xl bg-orange-500 text-white font-semibold disabled:opacity-50"
+                  className="px-6 py-3 rounded-xl bg-yellow-500 text-white font-semibold disabled:opacity-50"
                 >
                   Next
                 </button>
@@ -596,7 +596,7 @@ const Register = () => {
                 <button
                   type="submit"
                   disabled={!isStepValid()}
-                  className="px-6 py-3 rounded-xl bg-orange-500 text-white font-semibold disabled:opacity-50"
+                  className="px-6 py-3 rounded-xl bg-yellow-500 text-white font-semibold disabled:opacity-50"
                 >
                   {submitted ? "Applied ✓" : "Register / Apply"}
                 </button>
@@ -608,7 +608,7 @@ const Register = () => {
               <button
                 onClick={() => navigate("/login")}
                 type="button"
-                className="text-orange-600 font-semibold hover:underline"
+                className="text-yellow-600 font-semibold hover:underline"
               >
                 Login
               </button>

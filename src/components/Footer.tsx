@@ -11,7 +11,7 @@ const Footer = () => (
     <div className="container mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
       <div>
         <div className="text-xl font-extrabold tracking-tight">
-          We<span className="text-orange-400">Intern</span>
+          We<span className="text-yellow-400">Intern</span>
         </div>
         <p className="text-gray-400 text-sm">
           © {new Date().getFullYear()} WeIntern. All rights reserved.
@@ -24,7 +24,7 @@ const Footer = () => (
             key={s.label}
             href={s.href}
             aria-label={s.label}
-            className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-orange-500 transition-colors"
+            className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-yellow-500 transition-colors"
           >
             <s.icon size={18} />
           </a>

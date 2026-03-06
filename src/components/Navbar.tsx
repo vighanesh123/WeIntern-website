@@ -23,7 +23,7 @@ const Navbar = () => {
             <li key={l.href}>
               <a
                 href={l.href}
-                className="text-sm font-medium text-gray-600 hover:text-orange-500 transition-colors"
+                className="text-sm font-medium text-gray-600 hover:text-yellow-500 transition-colors"
               >
                 {l.label}
               </a>
@@ -48,7 +48,7 @@ const Navbar = () => {
                 <a
                   href={l.href}
                   onClick={() => setOpen(false)}
-                  className="text-sm font-medium text-gray-600 hover:text-orange-500 transition-colors"
+                  className="text-sm font-medium text-gray-600 hover:text-yellow-500 transition-colors"
                 >
                   {l.label}
                 </a>

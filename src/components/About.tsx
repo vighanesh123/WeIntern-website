@@ -22,7 +22,7 @@ const About = () => (
   <section id="about" className="py-20 px-4 md:px-8 lg:px-16 bg-gray-50">
     <div className="container mx-auto text-center">
       <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-4">
-        About <span className="text-orange-500">WeIntern</span>
+        About <span className="text-yellow-500">WeIntern</span>
       </h2>
       <p className="text-lg text-gray-600 max-w-2xl mx-auto mb-12">
         We connect talented students with companies that offer hands-on internship experiences, building the workforce of tomorrow.
@@ -34,8 +34,8 @@ const About = () => (
             key={v.title}
             className="bg-white rounded-xl p-8 border border-gray-200 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1 text-left"
           >
-            <div className="w-12 h-12 rounded-lg bg-orange-100 flex items-center justify-center mb-5">
-              <v.icon className="text-orange-500" size={24} />
+            <div className="w-12 h-12 rounded-lg bg-yellow-100 flex items-center justify-center mb-5">
+              <v.icon className="text-yellow-500" size={24} />
             </div>
             <h3 className="text-xl font-semibold text-gray-800 mb-3">{v.title}</h3>
             <p className="text-gray-600 leading-relaxed">{v.text}</p>
